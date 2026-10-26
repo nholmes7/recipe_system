@@ -29,6 +29,8 @@
 ,
     { "name": "Bbq Chickpea Sliders", "filename": "bbq_chickpea_sliders.yaml" }
 ,
+    { "name": "Beef Stroganoff", "filename": "beef_stroganoff.yaml" }
+,
     { "name": "Beet And Crispy Chickpea Salad", "filename": "beet_and_crispy_chickpea_salad.yaml" }
 ,
     { "name": "Beetroot Burgers", "filename": "beetroot_burgers.yaml" }
