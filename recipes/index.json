@@ -99,6 +99,8 @@
 ,
     { "name": "Coleslaw", "filename": "coleslaw.yaml" }
 ,
+    { "name": "Creamy Chicken And Gnocchi", "filename": "creamy_chicken_and_gnocchi.yaml" }
+,
     { "name": "Creamy Mushroom Pasta", "filename": "creamy_mushroom_pasta.yaml" }
 ,
     { "name": "Creamy Squash Mac And Cheese", "filename": "creamy_squash_mac_and_cheese.yaml" }
