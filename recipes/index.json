@@ -317,6 +317,8 @@
 ,
     { "name": "Red Cabbage And Carrot Salad", "filename": "red_cabbage_and_carrot_salad.yaml" }
 ,
+    { "name": "Reverse Sear Steak", "filename": "reverse_sear_steak.yaml" }
+,
     { "name": "Rhubarb Fool", "filename": "rhubarb_fool.yaml" }
 ,
     { "name": "Rhubarb Squares", "filename": "rhubarb_squares.yaml" }
